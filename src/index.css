@@ -1,0 +1,107 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poiret+One&display=swap');
+
+.heading{
+  font-weight: 400;
+  color: red;
+  display: block;
+  font-style: normal;
+}
+.job{
+  font-family:  "Poiret One", sans-serif;
+  font-weight: 400;
+  font-style: normal;;
+  color: red;
+  display: block;
+  margin-top: 0%;
+  margin-bottom: 0%;
+}
+.delete-button{
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: auto;
+}
+h2{
+  margin-top: 0px;
+  margin-bottom: 0px;
+  display: block;
+}
+.created-profiles{
+  margin-bottom: 20px;
+}
+p{
+  margin-top: 0px;
+}
+body{
+  background-color: rgb(200, 192, 192);
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  height: 400px;
+  width: 300px;
+  border: 1px solid black;
+  box-shadow:  9px 5px 5px rgb(79, 82, 79) ;
+  padding-left: 5px;
+  padding-right: 5px;
+  padding-top: 5px;
+  border-radius: 5px;
+}
+.image{
+  width: 100%;
+  height: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.picture{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cards{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.description{
+  font-size: 13px;
+  margin-top: 0%;
+}
+.btn{
+  border: none;
+  background-color: rgb(236, 197, 149);
+  height: 50px;
+  width: 100px;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-top: auto;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.form{
+  border: solid 2px black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  box-shadow: 5px 5px;
+  margin-bottom: 20px;
+}
+input, textarea{
+  height: 30px;
+}
+.label{
+  font-weight: bold;
+  font-size: 20px;
+}
+.submit-btn{
+  font-weight: bold;
+  height: 30px;
+  background-color: grey;
+  color: rgb(255, 226, 5);
+  font-size: 20px;
+  margin-bottom: 30px;
+}
